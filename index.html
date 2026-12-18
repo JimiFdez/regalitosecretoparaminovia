@@ -45,9 +45,9 @@ canvas{position:fixed;inset:0;pointer-events:none;z-index:40}
 <button id="mu" title="Música">🎵</button>
 <div id="in"><h2>Te han escrito algo</h2><div class="env"><div class="fl"></div><button class="seal" id="seal">24</button><div class="pt">Para ti</div><div class="st">★</div></div><p>Rompe el sello para abrirlo</p></div>
 <div class="hd"><small>PARA</small><h1>ti</h1></div><div class="g" id="g"></div><div class="m" id="m"><div class="box" id="b"></div></div><div id="t"></div><canvas id="c"></canvas>
-<script src="contenido.js"></script>
+<script>document.write('<script src="contenido.js?v='+Date.now()+'"><\/script>')</script>
 <script>
-const C=window.CONTENIDO||{dias:{}},prev=!!C.clave&&new URLSearchParams(location.search).get('preview')===C.clave,Y=C.anio||new Date().getFullYear();
+const C=window.CONTENIDO||{dias:{}},prev=!!C.clave&&new URLSearchParams(location.search).get('preview')===C.clave,Y=C.anio||new Date().getFullYear(),V=C.v?'?v='+C.v:'';
 let off=0;const abre=d=>prev||Date.now()+off>=new Date(Y,11,d).getTime();
 const $=id=>document.getElementById(id),esc=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const ls=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){}};
@@ -74,8 +74,8 @@ if(m=u.match(/instagram\.com\/(p|reel)\/([\w-]+)/))return `<iframe class="ig" sr
 function item(x,d,i){const h=x.titulo?`<h3>${esc(x.titulo)}</h3>`:'',k='vale'+d+'_'+i;
 switch(x.tipo){
 case'carta':return`<div class="it">${h}<p>${esc(x.texto)}</p></div>`;
-case'foto':return`<div class="it"><img src="${esc(x.archivo)}" alt="">${h}<p>${esc(x.texto)}</p></div>`;
-case'audio':return`<div class="it">${h}<audio controls preload="none" src="${esc(x.archivo)}"></audio></div>`;
+case'foto':return`<div class="it"><img src="${esc(x.archivo)+V}" alt="">${h}<p>${esc(x.texto)}</p></div>`;
+case'audio':return`<div class="it">${h}<audio controls preload="none" src="${esc(x.archivo)+V}"></audio></div>`;
 case'vale':return`<div class="it"><div class="vale ${ls(k)?'used':''}" id="${k}"><b>VALE</b>${h}<p>${esc(x.texto)}</p><button class="btn" onclick="canje('${k}')">Canjear</button></div></div>`;
 case'enlace':return`<div class="it">${h}${embed(x.url||'')}<p><a class="btn" target="_blank" rel="noopener" href="${esc(x.url)}">Abrir enlace ↗</a></p></div>`}
 return''}
