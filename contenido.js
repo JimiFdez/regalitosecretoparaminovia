@@ -1,5 +1,6 @@
 window.CONTENIDO={
  "anio": 2026,
+ "v": 1797633059147,
  "dias": {
   "1": [
    {
@@ -109,10 +110,34 @@ window.CONTENIDO={
     "archivo": "media/d15_1_d_a-15.jpg"
    }
   ],
-  "16": [],
-  "17": [],
-  "18": [],
-  "19": [],
+  "16": [
+   {
+    "tipo": "carta",
+    "titulo": "HOOOOOLA",
+    "texto": "hola pincesa espero que hoy estes bien y estes muy felis 💕"
+   }
+  ],
+  "17": [
+   {
+    "tipo": "foto",
+    "titulo": "pa que tup sepas",
+    "archivo": "media/d17_1_d_a-17.jpg"
+   }
+  ],
+  "18": [
+   {
+    "tipo": "foto",
+    "titulo": "FAMILIA TRADICIONAL FELIIIIIIIIS",
+    "archivo": "media/d18_1_d_a-18.jpeg"
+   }
+  ],
+  "19": [
+   {
+    "tipo": "vale",
+    "titulo": "Para tener un besito mío",
+    "texto": "Duración: ♾️\nCantidad: ♾️"
+   }
+  ],
   "20": [],
   "21": [],
   "22": [],
