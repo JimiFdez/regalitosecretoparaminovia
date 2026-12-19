@@ -138,7 +138,13 @@ window.CONTENIDO={
     "texto": "Duración: ♾️\nCantidad: ♾️"
    }
   ],
-  "20": [],
+  "20": [
+   {
+    "tipo": "carta",
+    "titulo": "HOOOLA A LA MAS PECIOSAAA",
+    "texto": "solo queria decirte q eres el amor de mi vida y que quiero casarme contiguis 🤗💕"
+   }
+  ],
   "21": [],
   "22": [],
   "23": [],
