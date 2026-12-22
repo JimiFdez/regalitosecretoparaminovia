@@ -151,6 +151,7 @@ window.CONTENIDO={
     "titulo": "para ir a hacer una cita especial 🤗",
     "texto": "Duración: ♾️\nCantidad: ♾️"
    }
+  ],
   "22": [   
    {
     "tipo": "foto",
