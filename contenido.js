@@ -145,9 +145,26 @@ window.CONTENIDO={
     "texto": "solo queria decirte q eres el amor de mi vida y que quiero casarme contiguis 🤗💕"
    }
   ],
-  "21": [],
-  "22": [],
-  "23": [],
+  "21": [
+   {
+    "tipo": "vale",
+    "titulo": "para ir a hacer una cita especial 🤗",
+    "texto": "Duración: ♾️\nCantidad: ♾️"
+   }
+  "22": [   
+   {
+    "tipo": "foto",
+    "titulo": "nosotras en navida",
+    "archivo": "media/1d4ca978a4fe4c356fd6d5a94fd39f97.jpg"
+   }
+  ],
+  "23": [
+   {
+    "tipo": "carta",
+    "titulo": "MAÑANA ES NOCHEBUENAAAAAAAAAAAAAAA",
+    "texto": "espero estes felis y tengas ganas de navida aunque por ahora esta sea separadis FISICAMENTE, poque yo siempre te tengo en el corasonsisisisito."
+   }
+  ],
   "24": []
  }
 };
