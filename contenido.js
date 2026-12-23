@@ -169,11 +169,11 @@ window.CONTENIDO={
   "24": [
    {
     "tipo": "audio",
-    "archivo": "media/audiolindid"
+    "archivo": "media/audiolindid.m4a"
    },
    {
     "tipo": "foto",
-    "archivo": "media/audiolindid"
+    "archivo": "media/fotis24"
    }
   ]
  }
