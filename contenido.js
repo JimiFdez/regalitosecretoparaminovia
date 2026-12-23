@@ -173,7 +173,7 @@ window.CONTENIDO={
    },
    {
     "tipo": "foto",
-    "archivo": "media/fotis24"
+    "archivo": "media/fotislindis .jpg"
    }
   ]
  }
