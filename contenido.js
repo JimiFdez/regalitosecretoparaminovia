@@ -166,6 +166,15 @@ window.CONTENIDO={
     "texto": "espero estes felis y tengas ganas de navida aunque por ahora esta sea separadis FISICAMENTE, poque yo siempre te tengo en el corasonsisisisito."
    }
   ],
-  "24": []
+  "24": [
+   {
+    "tipo": "audio",
+    "archivo": "media/audiolindid"
+   },
+   {
+    "tipo": "foto",
+    "archivo": "media/audiolindid"
+   }
+  ]
  }
 };
